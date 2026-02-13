@@ -1,0 +1,340 @@
+/* --------------------------------------------------
+   GLOBAL LAYOUT
+-------------------------------------------------- */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f7f9fc;
+  color: #333;
+}
+
+.page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* --------------------------------------------------
+   NAVIGATION BAR
+-------------------------------------------------- */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #4aa8cc;
+}
+
+/* Desktop nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+/* --------------------------------------------------
+   UNIFIED NAV BUTTON / LINK STYLING
+-------------------------------------------------- */
+.nav-links a,
+.nav-links button,
+.mobile-nav a,
+.mobile-nav button {
+  background: #6ec1e4;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.25s ease, transform 0.15s ease;
+  display: inline-block;
+}
+
+.nav-links a:hover,
+.nav-links button:hover,
+.mobile-nav a:hover,
+.mobile-nav button:hover {
+  background: #4aa8cc;
+  transform: translateY(-2px);
+}
+
+.nav-links a:active,
+.nav-links button:active,
+.mobile-nav a:active,
+.mobile-nav button:active {
+  transform: translateY(0);
+}
+
+/* --------------------------------------------------
+   MOBILE NAVIGATION
+-------------------------------------------------- */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* hide desktop nav */
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .mobile-nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .mobile-nav a,
+  .mobile-nav button {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    border-radius: 6px;
+    background: #6ec1e4;
+    color: white;
+    border: none;
+    font-size: 1rem;
+  }
+}
+
+/* --------------------------------------------------
+   HERO SECTION
+-------------------------------------------------- */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #6ec1e4, #f9d976);
+  color: #fff;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+/* --------------------------------------------------
+   CAROUSEL
+-------------------------------------------------- */
+.carousel-section {
+  width: 100%;
+  margin: 30px auto;
+}
+
+.carousel {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .carousel {
+    height: 220px;
+  }
+}
+
+/* --------------------------------------------------
+   HOMES GRID
+-------------------------------------------------- */
+.homes-section {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.homes-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.homes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.home-card {
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.2s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-4px);
+}
+
+.home-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.home-card h3 {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .home-card img {
+    height: 150px;
+  }
+}
+
+/* --------------------------------------------------
+   CONTACT PAGE
+-------------------------------------------------- */
+.contact-page {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  padding: 14px;
+  background: #6ec1e4;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.contact-form button:hover {
+  background: #4aa8cc;
+}
+
+@media (max-width: 600px) {
+  .contact-page {
+    padding: 10px;
+  }
+}
+
+/* --------------------------------------------------
+   ZIP SEARCH MODAL
+-------------------------------------------------- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+.modal {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 380px;
+  text-align: center;
+}
+
+.zip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.zip-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.zip-form button {
+  padding: 12px;
+  background: #6ec1e4;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.close-btn {
+  margin-top: 15px;
+  background: #ccc;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* --------------------------------------------------
+   SMOOTH SCROLL ANIMATIONS
+-------------------------------------------------- */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
